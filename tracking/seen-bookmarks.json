@@ -56,6 +56,14 @@
       "url": "https://x.com/czzzzzzJ_/status/2122266042491642027",
       "date": "2026-11-19",
       "slug": "maitian"
+    },
+    {
+      "id": "2126032449582813307",
+      "title": "shadcn 讲解 UI SDK：把界面拆成 Agent 也能用的行为原语",
+      "url": "https://x.com/shadcn/status/2126032449582813307",
+      "date": "2026-11-30",
+      "slug": "ui-sdk-agent",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

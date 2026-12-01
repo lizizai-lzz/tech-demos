@@ -64,6 +64,14 @@
       "date": "2026-11-30",
       "slug": "ui-sdk-agent",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2127403800659181964",
+      "title": "Unslop Anything：33 条无模型规则检测并去掉 AI 味界面（erkamyaman/unslop-anything）",
+      "url": "https://x.com/rammcodes/status/2127403800659181964",
+      "date": "2026-12-01",
+      "slug": "unslop-anything",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

@@ -72,6 +72,14 @@
       "date": "2026-12-01",
       "slug": "unslop-anything",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2127785589877686720",
+      "title": "Unreal Engine 开源 Lore Desktop、Epic Design System（EDS）与 Lore VS Code 插件",
+      "url": "https://x.com/UnrealEngine/status/2127785589877686720",
+      "date": "2026-12-02",
+      "slug": "eds-playground",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

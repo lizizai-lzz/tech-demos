@@ -80,6 +80,14 @@
       "date": "2026-12-02",
       "slug": "eds-playground",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2128099860029259904",
+      "title": "Ming-Image-0.2-Design-Layer：平面图拆成可编辑 RGBA 图层（蚂蚁百灵 / inclusionAI）",
+      "url": "https://x.com/AntLingAGI/status/2128099860029259904",
+      "date": "2026-12-03",
+      "slug": "ming-design-layer",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

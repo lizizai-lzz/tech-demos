@@ -1,0 +1,93 @@
+{
+  "sampleId": "landing",
+  "generatedAt": "2026-12-01T01:17:27.728Z",
+  "detectorVersion": "unslop-anything@3.2.0",
+  "version": 1,
+  "filesScanned": 1,
+  "unreadable": [],
+  "findings": [
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/landing/before.tsx",
+      "line": 6,
+      "snippet": "<section className=\"px-6 py-20 text-center bg-gradient-to-b from-indigo-50 to-white\">",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/landing/before.tsx",
+      "line": 10,
+      "snippet": "<h1 className=\"mt-4 text-5xl font-extrabold bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-500 bg-clip-text ",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/landing/before.tsx",
+      "line": 10,
+      "snippet": "<h1 className=\"mt-4 text-5xl font-extrabold bg-gradient-to-r from-violet-600 via-purple-600 to-fuchsia-500 bg-clip-text ",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "unverified-claim",
+      "family": "truthfulness",
+      "severity": "noticeable",
+      "file": "fixtures/landing/before.tsx",
+      "line": 14,
+      "snippet": "Trusted by 10,000+ teams worldwide to accelerate their product journey.",
+      "message": "Social proof or speed claim that the page does not back up.",
+      "fix": "Use a real, sourced number with what it compares to, or remove it. Never ship invented customer counts, logo walls, or testimonials."
+    },
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/landing/before.tsx",
+      "line": 18,
+      "snippet": "className=\"mt-8 rounded-full bg-gradient-to-r from-purple-600 to-indigo-600 px-8 py-4 text-white text-lg font-bold shado",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "tracked-caps-label",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/landing/before.tsx",
+      "line": 7,
+      "snippet": "<p className=\"text-sm font-semibold text-indigo-600 uppercase tracking-wider\">",
+      "message": "Small label in tracked capitals, the eyebrow above every section.",
+      "fix": "Use sentence case in the body face, one step smaller, without letter spacing. Or delete the label and let the heading carry the section."
+    },
+    {
+      "rule": "emoji-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/landing/before.tsx",
+      "line": 23,
+      "snippet": "{[\"⚡ Lightning fast\", \"🛡️ Enterprise ready\", \"🎨 Beautiful UI\"].map((f) => (",
+      "message": "Emoji in interface text, often standing in for an icon.",
+      "fix": "Use the platform icon set (SF Symbols, Material Symbols) with an accessibility label, or drop it."
+    }
+  ],
+  "ruleIds": [
+    "slop-gradient",
+    "gradient-text",
+    "unverified-claim",
+    "tracked-caps-label",
+    "emoji-icon"
+  ],
+  "counts": {
+    "critical": 0,
+    "noticeable": 5,
+    "minor": 2,
+    "total": 7
+  }
+}

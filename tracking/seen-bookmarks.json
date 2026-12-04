@@ -88,6 +88,14 @@
       "date": "2026-12-03",
       "slug": "ming-design-layer",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2128536778009108496",
+      "title": "MedGemma 2：面向健康 AI 开发者的开源多模态模型（Google DeepMind）",
+      "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+      "date": "2026-12-04",
+      "slug": "medgemma-2",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

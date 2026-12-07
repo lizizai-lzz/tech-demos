@@ -96,6 +96,14 @@
       "date": "2026-12-04",
       "slug": "medgemma-2",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2128920994689454100",
+      "title": "Vercel Racing：模型在 Sandbox 里训练 Rust→WASM 车手，浏览器用 vgpu 渲染",
+      "url": "https://x.com/vercel/status/2128920994689454100",
+      "date": "2026-12-07",
+      "slug": "vgpu-racing",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [
@@ -224,6 +232,12 @@
       "title": "HGhub 源库再分发（原 Minireel/HGhub 已删；第三方音视频播放客户端·版权风险）",
       "url": "https://x.com/jn121314/status/2120834175024644404",
       "date": "2026-11-13"
+    },
+    {
+      "id": "2128401350962954504",
+      "title": "阿里巴巴魔搭社区免费云主机促销（非可演示技术/薅羊毛）",
+      "url": "https://x.com/Mileson07/status/2128401350962954504",
+      "date": "2026-12-07"
     }
   ]
 }

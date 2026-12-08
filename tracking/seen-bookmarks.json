@@ -104,6 +104,14 @@
       "date": "2026-12-07",
       "slug": "vgpu-racing",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2129905884272689284",
+      "title": "gpt-anime-denoise：开源本地工具，去掉 GPT 二次元生图的鱼鳞纹（CXP-2024/gpt-anime-denoise）",
+      "url": "https://x.com/CXP1080/status/2129905884272689284",
+      "date": "2026-12-08",
+      "slug": "gpt-anime-denoise",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

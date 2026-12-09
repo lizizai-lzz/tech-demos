@@ -112,6 +112,14 @@
       "date": "2026-12-08",
       "slug": "gpt-anime-denoise",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2130085353239261390",
+      "title": "NeDO Web Sim：可嵌入 Three.js 的 WebGPU 神经形变模拟库，布料与软体实时模拟（scottstts/NeDO-Web-Sim）",
+      "url": "https://x.com/scottstts/status/2130085353239261390",
+      "date": "2026-12-09",
+      "slug": "nedo-web-sim",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

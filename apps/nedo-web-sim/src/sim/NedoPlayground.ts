@@ -81,22 +81,69 @@ export class NedoPlayground {
     this.onTelemetry = fn
   }
 
+  private async waitForContainerSize(container: HTMLElement): Promise<void> {
+    if (container.clientWidth > 64 && container.clientHeight > 64) return
+    await new Promise<void>((resolve) => {
+      const deadline = performance.now() + 4000
+      const tryResolve = () => {
+        if (container.clientWidth > 64 && container.clientHeight > 64) {
+          ro?.disconnect()
+          resolve()
+          return true
+        }
+        return false
+      }
+      const ro = new ResizeObserver(() => {
+        tryResolve()
+      })
+      ro.observe(container)
+      const tick = () => {
+        if (tryResolve()) return
+        if (performance.now() > deadline) {
+          ro.disconnect()
+          resolve()
+          return
+        }
+        requestAnimationFrame(tick)
+      }
+      requestAnimationFrame(tick)
+    })
+  }
+
   async mount(container: HTMLElement): Promise<void> {
     this.container = container
+    container.replaceChildren()
+    await this.waitForContainerSize(container)
     const caps = await probeCapabilities()
     this.useWebGpu = caps.webgpu
     this.cpuFallback = !caps.webgpu
 
     if (this.useWebGpu) {
-      const mod = await import('three/webgpu')
-      this.THREE = mod as unknown as ThreeModule
-      const renderer = new mod.WebGPURenderer({ antialias: true, alpha: true })
-      await renderer.init()
-      this.renderer = renderer
-    } else {
+      try {
+        const mod = await import('three/webgpu')
+        this.THREE = mod as unknown as ThreeModule
+        const renderer = new mod.WebGPURenderer({ antialias: true, alpha: false })
+        await renderer.init()
+        if (!getWebGPUDevice(renderer)) {
+          throw new Error('WebGPURenderer started without a usable GPUDevice')
+        }
+        this.renderer = renderer
+      } catch {
+        this.useWebGpu = false
+        this.cpuFallback = true
+        this.renderer = null
+        this.THREE = null
+      }
+    }
+
+    if (!this.renderer) {
       const mod = await import('three')
       this.THREE = mod
-      this.renderer = new mod.WebGLRenderer({ antialias: true, alpha: true })
+      this.renderer = new mod.WebGLRenderer({
+        antialias: true,
+        alpha: false,
+        preserveDrawingBuffer: true,
+      })
     }
 
     const THREE = this.THREE!
@@ -109,24 +156,24 @@ export class NedoPlayground {
 
     this.scene = new THREE.Scene()
     this.scene.background = new THREE.Color('#12141c')
-    this.scene.fog = new THREE.Fog('#12141c', 3.5, 9)
+    this.scene.fog = new THREE.Fog('#12141c', 4.5, 12)
 
-    this.camera = new THREE.PerspectiveCamera(42, w / h, 0.05, 40)
-    this.camera.position.set(1.35, 0.95, 1.55)
+    this.camera = new THREE.PerspectiveCamera(36, w / h, 0.03, 20)
 
     this.controls = new OrbitControls(this.camera, this.renderer.domElement)
     this.controls.enableDamping = true
-    this.controls.target.set(0, 0.28, 0)
-    this.controls.maxPolarAngle = Math.PI * 0.48
-    this.controls.minDistance = 0.65
-    this.controls.maxDistance = 4.5
+    this.controls.maxPolarAngle = Math.PI * 0.52
+    this.controls.minDistance = 0.26
+    this.controls.maxDistance = 1.6
 
     const hemi = new THREE.HemisphereLight(0xb8c8ff, 0x2a2418, 0.55)
     this.scene.add(hemi)
     const key = new THREE.DirectionalLight(0xfff4e8, 1.1)
     key.position.set(2.2, 3.5, 1.8)
-    key.castShadow = true
     this.scene.add(key)
+    const fill = new THREE.DirectionalLight(0x8899ff, 0.45)
+    fill.position.set(-1.5, 2, -2)
+    this.scene.add(fill)
 
     this.raycaster = new THREE.Raycaster()
 
@@ -184,7 +231,7 @@ export class NedoPlayground {
       }),
     )
 
-    const floorGeo = new THREE.CircleGeometry(2.2, 48)
+    const floorGeo = new THREE.CircleGeometry(0.95, 40)
     const floorMat = new THREE.MeshStandardMaterial({
       color: '#2a2f3d',
       roughness: 0.85,
@@ -214,16 +261,18 @@ export class NedoPlayground {
     world: World,
     scene: Scene,
   ): Promise<void> {
-    const segs = this.useWebGpu ? 22 : 3
+    // CPU-ref：13 分段 → 14×14 = 196 顶点（<200），仍用上游真实求解器
+    const segs = this.useWebGpu ? 22 : 13
+    const clothSize = this.useWebGpu ? 0.58 : 0.54
+    const sphereRadius = this.useWebGpu ? 0.17 : 0.14
+    const clothCenterY = sphereRadius * 2 + (this.useWebGpu ? 0.1 : 0.07)
     const clothMesh = createClothGrid({
-      width: this.useWebGpu ? 0.58 : 0.32,
-      height: this.useWebGpu ? 0.58 : 0.32,
+      width: clothSize,
+      height: clothSize,
       segmentsX: segs,
       segmentsY: segs,
-      center: [0, this.useWebGpu ? 0.52 : 0.38, 0],
+      center: [0, clothCenterY, 0],
     })
-
-    const sphereRadius = this.useWebGpu ? 0.17 : 0.1
     this.colliders.push(
       world.addCollider({
         type: 'sphere',
@@ -284,6 +333,7 @@ export class NedoPlayground {
     this.pickPositions = new Float32Array(cloth.vertexCount * 3)
     const pos = await cloth.readPositions()
     this.pickPositions.set(pos.subarray(0, this.pickPositions.length))
+    this.frameCamera('cloth', sphereRadius)
   }
 
   private async buildSoftScene(
@@ -291,9 +341,10 @@ export class NedoPlayground {
     world: World,
     scene: Scene,
   ): Promise<void> {
+    const softRadius = this.useWebGpu ? 0.13 : 0.11
     const tetMesh = this.useWebGpu
-      ? createTetSphere({ radius: 0.13, resolution: 5, center: [0, 0.42, 0] })
-      : createTetSphere({ radius: 0.09, resolution: 3, center: [0, 0.28, 0] })
+      ? createTetSphere({ radius: softRadius, resolution: 5, center: [0, 0.42, 0] })
+      : createTetSphere({ radius: softRadius, resolution: 4, center: [0, 0.34, 0] })
 
     const soft = world.addSoftBody({
       positions: tetMesh.positions,
@@ -331,6 +382,25 @@ export class NedoPlayground {
     this.pickPositions = new Float32Array(soft.vertexCount * 3)
     const pos = await soft.readPositions()
     this.pickPositions.set(pos.subarray(0, this.pickPositions.length))
+    this.frameCamera('soft', softRadius)
+  }
+
+  /** 将相机拉近，让布料/软体占据画面主体 */
+  private frameCamera(kind: SceneKind, subjectRadius = 0.14): void {
+    if (!this.camera || !this.controls) return
+    const focusY = kind === 'cloth' ? subjectRadius + 0.1 : subjectRadius + 0.22
+    const distance = kind === 'cloth' ? 0.62 : 0.55
+    const azimuth = 0.78
+    const elevation = 0.38
+    this.controls.target.set(0, focusY, 0)
+    this.camera.position.set(
+      Math.sin(azimuth) * distance * Math.cos(elevation),
+      focusY + Math.sin(elevation) * distance,
+      Math.cos(azimuth) * distance * Math.cos(elevation),
+    )
+    this.camera.fov = kind === 'cloth' ? 34 : 36
+    this.camera.updateProjectionMatrix()
+    this.controls.update()
   }
 
   private clearDeformable(): void {
@@ -405,15 +475,20 @@ export class NedoPlayground {
     this.fps = this.fps * 0.9 + (1 / Math.max(dt, 1e-6)) * 0.1
 
     if (this.world) {
-      this.accum += dt
-      while (this.accum >= FIXED_DT * MAX_SUBSTEPS) {
-        this.world.advance(FIXED_DT * MAX_SUBSTEPS)
-        this.accum -= FIXED_DT * MAX_SUBSTEPS
-      }
-      if (this.accum >= FIXED_DT) {
-        const steps = Math.floor(this.accum / FIXED_DT)
-        this.world.advance(steps * FIXED_DT)
-        this.accum -= steps * FIXED_DT
+      if (this.cpuFallback) {
+        // cpu-ref 同步求解较重：每帧最多 1 子步，保证 UI / 自动化点击不被长时间阻塞
+        this.world.step(1)
+      } else {
+        this.accum += dt
+        while (this.accum >= FIXED_DT * MAX_SUBSTEPS) {
+          this.world.advance(FIXED_DT * MAX_SUBSTEPS)
+          this.accum -= FIXED_DT * MAX_SUBSTEPS
+        }
+        if (this.accum >= FIXED_DT) {
+          const steps = Math.floor(this.accum / FIXED_DT)
+          this.world.advance(steps * FIXED_DT)
+          this.accum -= steps * FIXED_DT
+        }
       }
     }
 

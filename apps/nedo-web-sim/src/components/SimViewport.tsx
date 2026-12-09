@@ -51,5 +51,5 @@ export function SimViewport({
     if (resetToken > 0) playgroundRef.current?.reset()
   }, [resetToken])
 
-  return <div ref={hostRef} className="absolute inset-0" />
+  return <div ref={hostRef} className="absolute inset-0 min-h-[min(70vh,720px)]" />
 }

@@ -70,7 +70,7 @@ export default function App() {
         </div>
       </header>
 
-      <div className="relative mx-auto min-h-0 w-full max-w-6xl flex-1">
+      <div className="relative mx-auto w-full max-w-6xl flex-1 min-h-[min(70vh,720px)]">
         <SimViewport
           scene={scene}
           clothPreset={clothPreset}
@@ -85,7 +85,9 @@ export default function App() {
               <Label>场景</Label>
               <Select value={scene} onValueChange={(v) => v && setScene(v as SceneKind)}>
                 <SelectTrigger className="w-full">
-                  <SelectValue />
+                  <SelectValue>
+                    {SCENE_OPTIONS.find((o) => o.value === scene)?.label ?? '场景'}
+                  </SelectValue>
                 </SelectTrigger>
                 <SelectContent>
                   {SCENE_OPTIONS.map((opt) => (
@@ -105,7 +107,9 @@ export default function App() {
                   onValueChange={(v) => v && setClothPreset(v as ClothPresetId)}
                 >
                   <SelectTrigger className="w-full">
-                    <SelectValue />
+                    <SelectValue>
+                      {CLOTH_PRESET_LABELS[clothPreset]}
+                    </SelectValue>
                   </SelectTrigger>
                   <SelectContent>
                     {(Object.entries(CLOTH_PRESET_LABELS) as [ClothPresetId, string][]).map(
@@ -126,7 +130,9 @@ export default function App() {
                   onValueChange={(v) => v && setSoftPreset(v as SoftPresetId)}
                 >
                   <SelectTrigger className="w-full">
-                    <SelectValue />
+                    <SelectValue>
+                      {SOFT_PRESET_LABELS[softPreset]}
+                    </SelectValue>
                   </SelectTrigger>
                   <SelectContent>
                     {(Object.entries(SOFT_PRESET_LABELS) as [SoftPresetId, string][]).map(

@@ -120,6 +120,14 @@
       "date": "2026-12-09",
       "slug": "nedo-web-sim",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2130355135712743776",
+      "title": "nano-banana-parallax：Google Gemini 团队开源的 Agent Skill，用 Nano Banana 3 原生透明图层搭滚动驱动的多层 2.5D 视差叙事站（google-gemini/demolab）",
+      "url": "https://x.com/JackWoth98/status/2130355135712743776",
+      "date": "2026-12-10",
+      "slug": "nano-banana-parallax",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

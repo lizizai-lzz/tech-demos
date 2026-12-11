@@ -128,6 +128,14 @@
       "date": "2026-12-10",
       "slug": "nano-banana-parallax",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2130833660001788167",
+      "title": "sketch-svg-match：Anthony Fu 开源的零依赖手绘草图 / SVG 图标相似度匹配库，32×32 轮廓 + HOG/距离场指纹，搜 1.6 万图标约 2ms（antfu/sketch-svg-match）",
+      "url": "https://x.com/antfu7/status/2130833660001788167",
+      "date": "2026-12-11",
+      "slug": "sketch-svg-match",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

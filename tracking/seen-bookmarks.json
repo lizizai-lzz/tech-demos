@@ -136,6 +136,14 @@
       "date": "2026-12-11",
       "slug": "sketch-svg-match",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2132136174231900539",
+      "title": "Live2D From Image v1.0：shino369 开源的 Agent Skill，单张立绘 → 拆层对齐 → PSD2Live 绑定 → Cubism 5 .moc3 / VTube Studio / WebGL 预览（shino369/live2d-from-image）",
+      "url": "https://x.com/shino_ojisan/status/2132136174231900539",
+      "date": "2026-12-14",
+      "slug": "live2d-from-image",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

@@ -144,6 +144,14 @@
       "date": "2026-12-14",
       "slug": "live2d-from-image",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2132136167844028432",
+      "title": "lekhak-GPT：约 10M 参数的开源手写 transformer，给任意字体和文字，输出钢笔笔画并按时间逐笔写出，浏览器 WASM / WebGPU（vijayksingh/lekhak-gpt）",
+      "url": "https://x.com/dprophecyguy/status/2132136167844028432",
+      "date": "2026-12-15",
+      "slug": "lekhak-gpt",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

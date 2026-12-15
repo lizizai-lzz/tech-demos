@@ -1,0 +1,30 @@
+{
+  "name": "lekhak-gpt",
+  "version": "0.1.0",
+  "description": "Text in any font, written as a hand would write it: pen strokes with widths and timing, from a small model that runs in WebAssembly, or on the GPU with WebGPU",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/vijayksingh/lekhak-gpt.git" },
+  "homepage": "https://github.com/vijayksingh/lekhak-gpt#readme",
+  "bugs": "https://github.com/vijayksingh/lekhak-gpt/issues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./lekhak-gpt.wasm": "./dist/lekhak-gpt.wasm",
+    "./model/meta.json": "./model/meta.json",
+    "./model/model-f16.safetensors": "./model/model-f16.safetensors",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "model", "README.md", "LICENSE", "LICENSE-MODEL.md", "NOTICE.md", "MODEL_CARD.md", "THIRD_PARTY_LICENSES.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "keywords": ["handwriting", "font", "pen", "stroke", "animation", "svg", "webassembly", "webgpu"],
+  "scripts": {
+    "build": "sh ../scripts/build-npm.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -73,6 +73,7 @@ export function useDiffusionWorkbench() {
   } | null>(null)
 
   const loadTimerRef = useRef<ReturnType<typeof setInterval> | null>(null)
+  const txt2imgLoadSettledRef = useRef(false)
 
   const startLoadTimer = useCallback(() => {
     const start = Date.now()
@@ -90,6 +91,7 @@ export function useDiffusionWorkbench() {
   }, [])
 
   const onLoadProgress = useCallback((event: LoadProgressEvent) => {
+    if (txt2imgLoadSettledRef.current) return
     setStatus(formatLoadProgress(event))
   }, [])
 
@@ -140,6 +142,7 @@ export function useDiffusionWorkbench() {
       return
     }
     setBusy(true)
+    txt2imgLoadSettledRef.current = false
     startLoadTimer()
     try {
       await disposeUpscale()
@@ -154,6 +157,7 @@ export function useDiffusionWorkbench() {
       })
       await disposeTxt2Img()
       txt2imgPipeRef.current = pipe
+      txt2imgLoadSettledRef.current = true
       setLoadedKind('txt2img')
       setStatus('文生图模型已就绪，可输入提示词生成')
     } catch (error) {

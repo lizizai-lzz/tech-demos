@@ -152,6 +152,14 @@
       "date": "2026-12-15",
       "slug": "lekhak-gpt",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2132896217134682610",
+      "title": "Diffusers.js：Hugging Face 开源的浏览器端扩散库，用自研 WebGPU 内核本地跑文生图 / 编辑 / 超分 / 短视频 / 音乐，直接加载 Hub 原始权重（huggingface/diffusers.js）",
+      "url": "https://x.com/xenovacom/status/2132896217134682610",
+      "date": "2026-12-16",
+      "slug": "diffusers-js",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

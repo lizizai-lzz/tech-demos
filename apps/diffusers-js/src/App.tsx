@@ -234,7 +234,10 @@ function App() {
             </CardContent>
           </Card>
 
-          <p className="text-xs leading-relaxed text-muted-foreground">
+          <p
+            id="workbench-status"
+            className="text-xs leading-relaxed text-muted-foreground"
+          >
             {wb.status}
           </p>
         </aside>

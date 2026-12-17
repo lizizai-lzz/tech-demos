@@ -1,0 +1,77 @@
+{
+  "id": "bbox-scene",
+  "mode": "bbox",
+  "title": "框选提取（0–999 xyxy）",
+  "description": "点选预置归一化框，展示预计算的 RGBA 提取层",
+  "width": 480,
+  "height": 360,
+  "original": "original.png",
+  "layers": [
+    {
+      "id": "bg",
+      "name": "背景",
+      "file": "01-background.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "plant",
+      "name": "绿植",
+      "file": "02-plant.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "lamp",
+      "name": "台灯（全场景）",
+      "file": "03-lamp.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "mug",
+      "name": "马克杯（全场景）",
+      "file": "04-mug.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "extract-lamp",
+      "name": "提取 · 台灯",
+      "file": "extract-lamp.png",
+      "defaultVisible": false
+    },
+    {
+      "id": "extract-mug",
+      "name": "提取 · 马克杯",
+      "file": "extract-mug.png",
+      "defaultVisible": false
+    }
+  ],
+  "bboxes": [
+    {
+      "id": "lamp",
+      "label": "台灯",
+      "xyxy": [
+        400,
+        260,
+        610,
+        860
+      ],
+      "extractLayerId": "extract-lamp",
+      "hideLayerIds": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "mug",
+      "label": "马克杯",
+      "xyxy": [
+        700,
+        560,
+        870,
+        820
+      ],
+      "extractLayerId": "extract-mug",
+      "hideLayerIds": [
+        "mug"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2023",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "types": ["vite/client", "@webgpu/types"],
+    "allowArbitraryExtensions": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "nedo-web-sim": ["./vendor/nedo-web-sim/src/index.ts"],
+      "nedo-web-sim/three": ["./vendor/nedo-web-sim/src/three/index.ts"],
+      "nedo-web-sim/weights": ["./vendor/nedo-web-sim/src/weights/index.ts"],
+      "nedo-web-sim/testing": ["./vendor/nedo-web-sim/src/testing/index.ts"]
+    },
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src", "vendor/nedo-web-sim/src"]
+}

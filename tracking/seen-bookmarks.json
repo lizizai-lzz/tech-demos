@@ -160,6 +160,14 @@
       "date": "2026-12-16",
       "slug": "diffusers-js",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2133038098212684116",
+      "title": "Caramel-2：Cloudy 开源的 11 亿参数本地拟人英文 TTS，两个声音、六种语气、停顿与犹豫，Apple Silicon 上用 MLX 离线运行，Linux 可用 mlx CPU 后端（naklecha/caramel-2）",
+      "url": "https://x.com/naklecha/status/2133038098212684116",
+      "date": "2026-12-17",
+      "slug": "caramel-2",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

@@ -1,0 +1,154 @@
+{
+  "sampleId": "dashboard",
+  "generatedAt": "2026-12-01T01:17:27.653Z",
+  "detectorVersion": "unslop-anything@3.2.0",
+  "version": 1,
+  "filesScanned": 1,
+  "unreadable": [],
+  "findings": [
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 12,
+      "snippet": "<div className=\"min-h-screen bg-gradient-to-br from-purple-600 via-indigo-600 to-violet-800 p-6\">",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 16,
+      "snippet": "<p className=\"bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent text-xl font-bold\">",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "gradient-text",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 16,
+      "snippet": "<p className=\"bg-gradient-to-r from-purple-300 to-pink-300 bg-clip-text text-transparent text-xl font-bold\">",
+      "message": "Gradient-filled text.",
+      "fix": "Emphasize with weight or size from the type scale, in a solid theme color."
+    },
+    {
+      "rule": "slop-gradient",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 47,
+      "snippet": "className=\"mt-6 w-full rounded-xl bg-gradient-to-r from-purple-500 to-indigo-600 px-6 py-3 text-white font-semibold shad",
+      "message": "Purple, indigo, or pink gradient: the default AI palette.",
+      "fix": "Use a flat surface from the theme. Keep a gradient only if it comes from the brand (logo, icon) and record that in .unslop-anything/decisions.md."
+    },
+    {
+      "rule": "sparkle-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 5,
+      "snippet": "{ label: \"Revenue\", value: \"98.4%\", delta: \"+12%\", icon: \"✨\" },",
+      "message": "Sparkle icon. It usually marks an AI feature or stands in for meaning.",
+      "fix": "Use an icon that names the action, or a text label. If it marks an AI feature, make sure that feature is not in the way of the core task."
+    },
+    {
+      "rule": "invented-stat",
+      "family": "truthfulness",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 5,
+      "snippet": "{ label: \"Revenue\", value: \"98.4%\", delta: \"+12%\", icon: \"✨\" },",
+      "message": "Hard-coded statistic in the interface.",
+      "fix": "Compute it from real data, or mark it as placeholder content. Stat tiles with invented numbers mislead users."
+    },
+    {
+      "rule": "invented-stat",
+      "family": "truthfulness",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 6,
+      "snippet": "{ label: \"Users\", value: \"24.7K\", delta: \"+847\", icon: \"🚀\" },",
+      "message": "Hard-coded statistic in the interface.",
+      "fix": "Compute it from real data, or mark it as placeholder content. Stat tiles with invented numbers mislead users."
+    },
+    {
+      "rule": "invented-stat",
+      "family": "truthfulness",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 7,
+      "snippet": "{ label: \"Uptime\", value: \"99.99%\", delta: \"Perfect\", icon: \"⚡\" },",
+      "message": "Hard-coded statistic in the interface.",
+      "fix": "Compute it from real data, or mark it as placeholder content. Stat tiles with invented numbers mislead users."
+    },
+    {
+      "rule": "sparkle-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 15,
+      "snippet": "<span className=\"text-2xl\">✨</span>",
+      "message": "Sparkle icon. It usually marks an AI feature or stands in for meaning.",
+      "fix": "Use an icon that names the action, or a text label. If it marks an AI feature, make sure that feature is not in the way of the core task."
+    },
+    {
+      "rule": "welcome-back",
+      "family": "copy",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 24,
+      "snippet": "<h1 className=\"text-2xl font-bold text-gray-900\">Welcome back, Creator</h1>",
+      "message": "\"Welcome back\" spending prime screen space on a greeting.",
+      "fix": "Use that space for what a returning user came to do."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 36,
+      "snippet": "<span className=\"inline-block w-2 h-2 rounded-full bg-green-500 mr-1\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 37,
+      "snippet": "<span className=\"inline-block w-2 h-2 rounded-full bg-yellow-500 mr-1\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/dashboard/before.tsx",
+      "line": 38,
+      "snippet": "<span className=\"inline-block w-2 h-2 rounded-full bg-red-500\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    }
+  ],
+  "ruleIds": [
+    "slop-gradient",
+    "gradient-text",
+    "sparkle-icon",
+    "invented-stat",
+    "welcome-back",
+    "status-dot"
+  ],
+  "counts": {
+    "critical": 0,
+    "noticeable": 4,
+    "minor": 9,
+    "total": 13
+  }
+}

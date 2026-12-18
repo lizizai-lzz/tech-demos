@@ -168,6 +168,14 @@
       "date": "2026-12-17",
       "slug": "caramel-2",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2133271225682260006",
+      "title": "HyperFrames：HeyGen 开源的「Write HTML, render MP4」AI 视频编排框架，刚破 10 万星，提供零依赖浏览器播放器 @hyperframes/player 与浏览器校验器 @hyperframes/lint（heygen-com/hyperframes）",
+      "url": "https://x.com/HyperFrames_/status/2133271225682260006",
+      "date": "2026-12-18",
+      "slug": "hyperframes-studio",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

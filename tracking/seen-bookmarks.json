@@ -184,6 +184,14 @@
       "date": "2026-12-21",
       "slug": "pdd-kit-studio",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2135092911377363241",
+      "title": "FireyJS：Three.js 实时火焰、熔岩与火箭尾焰库（WebGPU / WebGL 2，32 预设 + 立体声合成，maxliebscher/FireyJS）",
+      "url": "https://x.com/maxliebscher/status/2135092911377363241",
+      "date": "2026-12-22",
+      "slug": "fireyjs-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

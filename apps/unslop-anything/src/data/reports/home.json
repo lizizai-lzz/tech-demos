@@ -1,0 +1,84 @@
+{
+  "sampleId": "home",
+  "generatedAt": "2026-12-01T01:17:27.691Z",
+  "detectorVersion": "unslop-anything@3.2.0",
+  "version": 1,
+  "filesScanned": 1,
+  "unreadable": [],
+  "findings": [
+    {
+      "rule": "nested-cards",
+      "family": "looks-generated",
+      "severity": "noticeable",
+      "file": "fixtures/home/before.tsx",
+      "line": 9,
+      "snippet": "<Card className=\"p-5 shadow-md\">",
+      "message": "A card inside a card.",
+      "fix": "Keep one container level. Group inner content with spacing, a divider, or a list section instead."
+    },
+    {
+      "rule": "sparkle-icon",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/home/before.tsx",
+      "line": 11,
+      "snippet": "<span className=\"text-lg\">✨</span>",
+      "message": "Sparkle icon. It usually marks an AI feature or stands in for meaning.",
+      "fix": "Use an icon that names the action, or a text label. If it marks an AI feature, make sure that feature is not in the way of the core task."
+    },
+    {
+      "rule": "buzzword-copy",
+      "family": "copy",
+      "severity": "minor",
+      "file": "fixtures/home/before.tsx",
+      "line": 13,
+      "snippet": "<p className=\"text-gray-600 text-sm\">Unlock your full potential seamlessly in one place</p>",
+      "message": "Marketing filler in the interface.",
+      "fix": "Say what the screen does in plain words, or delete the line."
+    },
+    {
+      "rule": "status-dot",
+      "family": "looks-generated",
+      "severity": "minor",
+      "file": "fixtures/home/before.tsx",
+      "line": 25,
+      "snippet": "<span className=\"inline-block w-2 h-2 rounded-full bg-emerald-400 mt-1\" />",
+      "message": "Small colored dot. Decorative dots next to labels are a common generated tell.",
+      "fix": "Keep it only if it shows a real status the user acts on, with a text label or shape, never color alone. Otherwise delete it."
+    },
+    {
+      "rule": "welcome-back",
+      "family": "copy",
+      "severity": "minor",
+      "file": "fixtures/home/before.tsx",
+      "line": 31,
+      "snippet": "<p className=\"text-gray-500 text-sm\">Welcome back, Alex</p>",
+      "message": "\"Welcome back\" spending prime screen space on a greeting.",
+      "fix": "Use that space for what a returning user came to do."
+    },
+    {
+      "rule": "invented-stat",
+      "family": "truthfulness",
+      "severity": "minor",
+      "file": "fixtures/home/before.tsx",
+      "line": 33,
+      "snippet": "<p className=\"text-3xl font-bold text-gray-900 mt-2\">98.7%</p>",
+      "message": "Hard-coded statistic in the interface.",
+      "fix": "Compute it from real data, or mark it as placeholder content. Stat tiles with invented numbers mislead users."
+    }
+  ],
+  "ruleIds": [
+    "nested-cards",
+    "sparkle-icon",
+    "buzzword-copy",
+    "status-dot",
+    "welcome-back",
+    "invented-stat"
+  ],
+  "counts": {
+    "critical": 0,
+    "noticeable": 1,
+    "minor": 5,
+    "total": 6
+  }
+}

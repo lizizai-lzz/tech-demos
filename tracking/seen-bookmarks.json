@@ -200,6 +200,14 @@
       "date": "2026-12-24",
       "slug": "moveset-ui",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2134678162604720137",
+      "title": "AllWeatherJS：Three.js 程序化天空、风雨雪、闪电与立体声天气（WebGPU / WebGL 2，maxliebscher/AllWeatherJS，MIT）",
+      "url": "https://x.com/maxliebscher/status/2134678162604720137",
+      "date": "2026-12-25",
+      "slug": "allweatherjs-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [
@@ -334,6 +342,12 @@
       "title": "阿里巴巴魔搭社区免费云主机促销（非可演示技术/薅羊毛）",
       "url": "https://x.com/Mileson07/status/2128401350962954504",
       "date": "2026-12-07"
+    },
+    {
+      "id": "2135953856253284813",
+      "title": "别再让 AI 从零手搓组件了：10 个成熟 UI 组件库清单（sonner、cmdk、input-otp 等，清单类，非单一可演示技术）",
+      "url": "https://x.com/awe0_io/status/2135953856253284813",
+      "date": "2026-12-25"
     }
   ]
 }

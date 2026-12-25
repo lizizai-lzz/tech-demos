@@ -1,0 +1,35 @@
+{
+  "id": "design-poster",
+  "mode": "design",
+  "title": "海报排版拆层",
+  "description": "一般设计拆层：背景、装饰、标题、主体",
+  "width": 480,
+  "height": 360,
+  "original": "original.png",
+  "layers": [
+    {
+      "id": "bg",
+      "name": "背景",
+      "file": "01-background.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "orn",
+      "name": "装饰",
+      "file": "02-ornaments.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "title",
+      "name": "标题区",
+      "file": "03-title.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "subj",
+      "name": "主体",
+      "file": "04-subject.png",
+      "defaultVisible": true
+    }
+  ]
+}

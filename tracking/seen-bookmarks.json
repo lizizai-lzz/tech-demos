@@ -208,6 +208,14 @@
       "date": "2026-12-25",
       "slug": "allweatherjs-lab",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2135744599734010044",
+      "title": "Sculta：纯 Rust/WASM 面向 AI Agent 的无头 3D 建模引擎（wrong-nebula/sculta，GPL-3.0，sculta-3d@0.5.0）",
+      "url": "https://x.com/bebuu_ai/status/2135744599734010044",
+      "date": "2026-12-28",
+      "slug": "sculta-studio",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

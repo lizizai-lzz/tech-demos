@@ -216,6 +216,14 @@
       "date": "2026-12-28",
       "slug": "sculta-studio",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2135424027992666562",
+      "title": "Extend Office Kit：Rust/WASM 开源 Office 文档解析、2D/3D 图表渲染与双向编辑套件（extend-hq/office-kit，MIT）",
+      "url": "https://x.com/kushalbyatnal/status/2135424027992666562",
+      "date": "2026-12-29",
+      "slug": "office-kit-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

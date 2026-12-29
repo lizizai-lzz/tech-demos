@@ -1,0 +1,37 @@
+export {
+  deserializeIndex,
+  isSketchIndexBuffer,
+  serializeIndex,
+} from './binary'
+export {
+  createIndex,
+  filterIndex,
+  match,
+  matchById,
+  mergeIndexes,
+  mergeMatches,
+  prepareQuery,
+} from './matcher'
+export type {
+  BinaryInput,
+  CreateIndexOptions,
+  IconifyAliasLike,
+  IconifyJSONLike,
+  IconSvgInput,
+  IdQueryInput,
+  IndexSource,
+  MatchOptions,
+  MatchQuery,
+  PreparedQuery,
+  PrepareQueryInput,
+  PrepareQueryOptions,
+  SketchAlgorithm,
+  SketchIndex,
+  SketchMatch,
+  Stroke,
+  StrokeInput,
+  StrokePoint,
+  SvgInput,
+  SvgQueryInput,
+  SvgStringInput,
+} from './types'

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Python
+.venv
+__pycache__/
+*.pyc
+
+# Model weights (~2.4 GB)
+engine/weights/
+engine/generations/
+
+# Build
+dist
+
+# Logs
+*.log

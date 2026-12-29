@@ -1,0 +1,65 @@
+{
+  "id": "character-rig",
+  "mode": "character",
+  "title": "角色绑定拆层",
+  "description": "按语义与遮挡顺序：背景 → 阴影 → 肢体 → 服装 → 五官 → 头发 → 头饰",
+  "width": 480,
+  "height": 480,
+  "original": "original.png",
+  "layers": [
+    {
+      "id": "bg",
+      "name": "背景",
+      "file": "01-background.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "shadow",
+      "name": "脚下阴影",
+      "file": "02-shadow.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "legs",
+      "name": "腿部",
+      "file": "03-legs.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "garment",
+      "name": "服装",
+      "file": "04-garment.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "arm-l",
+      "name": "左臂",
+      "file": "05-arm-left.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "arm-r",
+      "name": "右臂",
+      "file": "06-arm-right.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "face",
+      "name": "五官",
+      "file": "07-face.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "hair",
+      "name": "头发",
+      "file": "08-hair.png",
+      "defaultVisible": true
+    },
+    {
+      "id": "hat",
+      "name": "头饰",
+      "file": "09-headwear.png",
+      "defaultVisible": true
+    }
+  ]
+}

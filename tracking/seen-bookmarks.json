@@ -224,6 +224,14 @@
       "date": "2026-12-29",
       "slug": "office-kit-lab",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2137619961623330889",
+      "title": "pdfblood：Blood 语言从零编写的 8MB/WASM 开源 PDF 引擎（PDF→Markdown/表格/图片 + 无浏览器 HTML→PDF + 合并旋转，ohernandezdev/pdfblood，MIT）",
+      "url": "https://x.com/ohernandezdev/status/2137619961623330889",
+      "date": "2026-12-30",
+      "slug": "pdfblood-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

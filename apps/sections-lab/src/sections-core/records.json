@@ -1,0 +1,490 @@
+[
+  {
+    "documented": "NSK lists a 25 mm bore, 52 mm outside diameter, 15 mm width and nine 7.938 mm balls for its open 6205.",
+    "model": "Concentric rings, concave raceways, two stamped cage halves and rivets. Detail cuts radially through a ball and both grooves.",
+    "unknown": "Pitch diameter 38.5 mm, groove clearance, shoulders, rivets and warm finish are illustrative. Fillets do not reproduce the specified mounting chamfer. No lubricant.",
+    "parts": [
+      [
+        "Inner ring",
+        "Seats on the shaft. Its outer groove carries the inner track."
+      ],
+      [
+        "Outer ring",
+        "Transfers load from the balls into the housing."
+      ],
+      [
+        "Rolling balls",
+        "Hardened spheres roll in the tracks, carrying load between the rings."
+      ],
+      [
+        "Cage",
+        "Pressed pockets space the balls around the tracks."
+      ],
+      [
+        "Rivets",
+        "Join the halves of the cage between pockets."
+      ]
+    ],
+    "links": [
+      [
+        "NSK · 6205 dimensions and rolling elements",
+        "https://www.nsk.com/eu-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/single-row-deep-groove-ball-bearings/6205-apn.html"
+      ]
+    ],
+    "detail": [
+      7,
+      64,
+      3,
+      1.32,
+      0,
+      90,
+      0,
+      0.36,
+      0
+    ]
+  },
+  {
+    "documented": "Rule 3.01 specifies a 9–9¼ inch circumference and a stitched cover. Manufacturing accounts describe a cushioned cork centre and four yarn layers.",
+    "model": "73.6 mm body diameter gives 9.10 inches around the cover. Cork diameter is 20.6 mm. A periodic seam carries 108 pairs of raised stitches.",
+    "unknown": "Seam path, thread entry and winding radii are approximations. Yarn is a bulk material with oriented fibres. No individual yarn paths or mass validation.",
+    "parts": [
+      [
+        "Cork",
+        "Light, resilient centre of the pill."
+      ],
+      [
+        "Black rubber",
+        "Inner cushion around the cork."
+      ],
+      [
+        "Red rubber",
+        "Outer rubber jacket completes the pill."
+      ],
+      [
+        "Grey wool · inner",
+        "Thick winding builds up the ball around its centre."
+      ],
+      [
+        "White wool",
+        "Second winding under tension."
+      ],
+      [
+        "Grey wool · outer",
+        "Third wool winding builds the outer contour."
+      ],
+      [
+        "Finishing yarn",
+        "Fine outer wrap makes a smooth bed for the cover."
+      ],
+      [
+        "Hide",
+        "Tough cover protects the tensioned windings."
+      ],
+      [
+        "Stitches",
+        "Raised red thread draws the two edges together."
+      ]
+    ],
+    "links": [
+      [
+        "MLB · Official Baseball Rules, 3.01",
+        "https://content.mlb.com/documents/2/2/4/305750224/2019_Official_Baseball_Rules_FINAL_.pdf#page=17"
+      ],
+      [
+        "How Products Are Made · Baseball",
+        "https://pub.deadnet.se/Books_and_manuals_on_various_stuff/Reference/Schlager%20-%20How%20Products%20Are%20Made/Schlager%20-%20How%20Products%20Are%20Made%20-%20An%20Illustrated%20Guide%20to%20Product%20Manufacturing%20Vol.%201.pdf#page=63"
+      ],
+      [
+        "99Baseballs · winding sequence only",
+        "https://99baseballs.com/equipment/baseballs/windings-inside-a-baseball/"
+      ]
+    ],
+    "detail": [
+      80,
+      26,
+      30,
+      1.51,
+      46,
+      5,
+      24,
+      0,
+      0.12
+    ]
+  },
+  {
+    "documented": "Southwire specifies 26 aluminium and 7 steel strands. APAR lists diameters of 4.44 and 3.45 mm respectively and 28.14 mm overall.",
+    "model": "One straight steel core and three helical layers of 6, 10 and 16. The rounded strand sizes give 28.11 mm overall, 0.03 mm below the catalogue value.",
+    "unknown": "Lay lengths of 136, 223 and 311 mm are chosen. Circular transverse sections shear along the helix. Actual wire-normal profiles, contact flattening and zinc thickness are unresolved.",
+    "parts": [
+      [
+        "Steel core",
+        "Seven galvanised strands give the conductor tensile strength."
+      ],
+      [
+        "Inner aluminium",
+        "Ten conductors wind around the steel."
+      ],
+      [
+        "Outer aluminium",
+        "Sixteen more conductors reverse the lay direction."
+      ]
+    ],
+    "links": [
+      [
+        "Southwire · Drake construction",
+        "https://www.southwire.com/wire-cable/bare-aluminum-overhead-transmission-distribution/acsr/p/10154339"
+      ],
+      [
+        "APAR · ASTM B232 conductor table",
+        "https://apar.com/wp-content/uploads/2021/02/1.-ACSR.pdf#page=43"
+      ]
+    ],
+    "detail": [
+      70,
+      10,
+      18,
+      0.91,
+      90,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "documented": "DENSO describes the alumina insulator, terminal, glass seals, resistor, copper-cored centre electrode and welded ground electrode.",
+    "model": "A generic resistor plug with a 14 mm thread, 1.25 mm pitch, 19 mm reach, 16 mm hex and 0.8 mm firing gap. Detail follows the ground strap.",
+    "unknown": "Envelope and inner lengths are design choices. Thread profile and seals are simplified. Internal packing, logos, plating and terminal threads are omitted.",
+    "parts": [
+      [
+        "Alumina",
+        "Insulates the conductor from the metal shell. Ribs lengthen the surface leakage path."
+      ],
+      [
+        "Shell",
+        "Threads into the head and supports the insulator."
+      ],
+      [
+        "Terminal & stem",
+        "Conduct high voltage into the plug."
+      ],
+      [
+        "Glass seal",
+        "Conductive glass joins and seals the inner stack."
+      ],
+      [
+        "Resistor",
+        "Reduces electrical interference during discharge."
+      ],
+      [
+        "Copper core",
+        "Conducts heat away from the firing tip."
+      ],
+      [
+        "Nickel alloy",
+        "Protects the copper and forms the exposed firing surface."
+      ],
+      [
+        "Seat gasket",
+        "Compresses against the cylinder head."
+      ],
+      [
+        "Ground strap",
+        "Returns current to the shell across the firing gap."
+      ]
+    ],
+    "links": [
+      [
+        "DENSO · construction and section drawing",
+        "https://www.denso.com/global/en/products-and-services/automotive-service-parts-and-accessories/plug/basic/structure/"
+      ]
+    ],
+    "detail": [
+      18,
+      -6,
+      16,
+      3.35,
+      0,
+      0,
+      0,
+      -0.166,
+      -0.717
+    ]
+  },
+  {
+    "documented": "Citrus anatomy distinguishes coloured flavedo, spongy albedo, segment membranes and juice vesicles.",
+    "model": "A seedless fruit with eleven warped compartments and a narrow central air space. A 3D cellular material represents elongated juice sacs.",
+    "unknown": "Shape, segment count, peel thickness, vesicle pattern and pigmentation are synthetic. Individual vesicles have optical borders, no separate mesh or fluid simulation.",
+    "parts": [
+      [
+        "Flavedo",
+        "Coloured outer peel with oil glands. Surface pits suggest the gland pattern."
+      ],
+      [
+        "Albedo & axis",
+        "Pale spongy tissue cushions the fruit and surrounds its centre."
+      ],
+      [
+        "Segment wall",
+        "Membranes separate adjacent juice compartments."
+      ],
+      [
+        "Juice sacs",
+        "Elongated vesicles fill each segment."
+      ]
+    ],
+    "links": [
+      [
+        "Citrus Fruit · anatomy, fig. 5.1",
+        "https://www.fbise.edu.pk/LIBRARY/4331.pdf#page=125"
+      ]
+    ],
+    "detail": [
+      97,
+      17,
+      16,
+      0.87,
+      90,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "documented": "The USDA Wood Handbook describes pith, heartwood, sapwood, bark and the changing cell structure across a growth ring.",
+    "model": "An eccentric, slightly curved axis carries nested growth bands through a 76 mm billet. Detail shows the same bands in end grain.",
+    "unknown": "Representative pine with no species or age assignment. Ring spacing, bark relief and colour are synthetic. Cellular structure, knots and cracks are omitted.",
+    "parts": [
+      [
+        "Pith",
+        "Small central remnant of early stem growth."
+      ],
+      [
+        "Heartwood",
+        "Older inner wood. Extractives can darken it."
+      ],
+      [
+        "Sapwood",
+        "Outer wood that conducted water in the living stem."
+      ],
+      [
+        "Inner bark",
+        "The living bark transports sugars. The thin cambium is unresolved."
+      ],
+      [
+        "Outer bark",
+        "Rough protective tissue around the stem."
+      ]
+    ],
+    "links": [
+      [
+        "USDA Forest Products Laboratory · Structure of Wood",
+        "https://research.fs.usda.gov/download/treesearch/7154.pdf#page=2"
+      ]
+    ],
+    "detail": [
+      24,
+      14,
+      -12,
+      0.84,
+      0,
+      0,
+      9,
+      0,
+      0
+    ]
+  },
+  {
+    "documented": "UNB specimen 2017-0128 records dark host rock, chalcedony, milky quartz and inward-growing amethyst in an open cavity.",
+    "model": "A warped shell with nested mineral zones. Intergrown six-sided prisms project into the hollow. Studio traces refraction and approximate absorption.",
+    "unknown": "Size, crystal positions and simplified terminations are invented. This is a structural analogue of the collection specimen. Birefringence is omitted.",
+    "parts": [
+      [
+        "Host rock",
+        "Encloses the original cavity."
+      ],
+      [
+        "Banded agate",
+        "Layers of fine-grained silica line the cavity wall."
+      ],
+      [
+        "Milky quartz",
+        "Pale crystalline zone beneath the coloured tips."
+      ],
+      [
+        "Amethyst",
+        "Violet quartz grew into the remaining open space."
+      ]
+    ],
+    "links": [
+      [
+        "University of New Brunswick · specimen 2017-0128",
+        "https://unbgeology.lib.unb.ca/specimens/unb-2017-0128"
+      ]
+    ],
+    "detail": [
+      -25,
+      46,
+      -13,
+      1.43,
+      -21,
+      53,
+      15,
+      0.08,
+      0.12
+    ]
+  },
+  {
+    "documented": "Motorservice illustrates a spin-on filter with a bypass, bowl, supporting tube, base, anti-drain valve and filter medium.",
+    "model": "48 pleats, perforated support, eight inlet holes, a threaded outlet and a closed spring-loaded poppet. Detail cuts across the flow channels.",
+    "unknown": "Generic sizes, spring supports, valve seats and colours. Seams, adhesive, threads and contacts are simplified. No fluid or pressure simulation.",
+    "parts": [
+      [
+        "Bowl & rim",
+        "Enclose the oil and retain the base."
+      ],
+      [
+        "Base plate",
+        "Outer holes admit oil. The threaded centre is the return."
+      ],
+      [
+        "Gasket & poppet",
+        "The perimeter gasket seals the mount. The upper disc closes the bypass."
+      ],
+      [
+        "Anti-drain valve",
+        "Flexible lip covers the inlets when pressure falls."
+      ],
+      [
+        "End caps",
+        "Seal the ends of the pleated pack."
+      ],
+      [
+        "Filter paper",
+        "Pleats fit a large filtering area into the can."
+      ],
+      [
+        "Perforated tube",
+        "Supports the paper and admits filtered oil to the return."
+      ],
+      [
+        "Springs & support",
+        "Hold the pack in place and load the bypass poppet."
+      ]
+    ],
+    "links": [
+      [
+        "Motorservice · Technical Filter Brochure, spin-on section",
+        "https://www.ms-motorservice.com/Rheinmetall%20Insurance%20Services/MediaAssets/technical-filter-brochure_3036138.pdf#page=41"
+      ]
+    ],
+    "detail": [
+      25,
+      63,
+      12,
+      0.92,
+      0,
+      90,
+      7,
+      0,
+      0
+    ]
+  },
+  {
+    "documented": "Eminence shows a moving-coil motor, pole, magnet, basket, spider, cone and surround, and explains how the winding drives the cone.",
+    "model": "200 mm frame. A former and winding sit between a 24 mm radius pole and a 27 mm radius plate bore. Detail cuts across that annular gap.",
+    "unknown": "Generic vented driver. Winding is a solid annulus with wire relief. Dimensions and materials are chosen. Leads, terminals, glue and magnetic field are omitted.",
+    "parts": [
+      [
+        "Pole & plates",
+        "Steel directs magnetic flux through a narrow annular gap."
+      ],
+      [
+        "Ferrite magnet",
+        "Provides the static magnetic field."
+      ],
+      [
+        "Coil former",
+        "Light cylindrical support joins the winding to the cone."
+      ],
+      [
+        "Copper winding",
+        "Current in the magnetic gap produces a force on the coil."
+      ],
+      [
+        "Basket",
+        "Rigid frame supports the motor and suspension."
+      ],
+      [
+        "Spider",
+        "Corrugated suspension centres the moving assembly."
+      ],
+      [
+        "Cone & dust cap",
+        "Cone moves air. The cap covers the centre."
+      ],
+      [
+        "Surround",
+        "Flexible roll supports the outer edge of the cone."
+      ]
+    ],
+    "links": [
+      [
+        "Eminence · loudspeaker anatomy",
+        "https://eminence.com/pages/how-speakers-work"
+      ],
+      [
+        "Eminence · manufacturing process",
+        "https://eminence.com/blogs/blog/how-speakers-are-built"
+      ]
+    ],
+    "detail": [
+      17,
+      79,
+      6,
+      1.39,
+      0,
+      90,
+      -22,
+      0,
+      0
+    ]
+  },
+  {
+    "documented": "Hexcel gives a ¼ inch cell and .002 inch foil as a honeycomb designation example. Expanded hexagonal core has paired walls at bonded nodes.",
+    "model": "6.35 mm pitch across flats, 0.0508 mm foil and 0.1016 mm paired walls. A 12.7 mm core separates bonded composite skins.",
+    "unknown": "Coupon dimensions, adhesive, weave, ply sequence and colours are illustrative. Foil junctions are idealised. The twill is a material pattern with unresolved tow geometry.",
+    "parts": [
+      [
+        "Aluminium foil",
+        "Thin hexagonal walls carry shear between the skins."
+      ],
+      [
+        "Bond film",
+        "Adhesive transfers load between foil and face sheet."
+      ],
+      [
+        "Carbon laminate",
+        "Stiff skins resist bending when held apart."
+      ]
+    ],
+    "links": [
+      [
+        "Hexcel · HexWeb Honeycomb Attributes and Properties",
+        "https://www.hexcel.com/wp-content/uploads/2026/01/HexWebHoneycombAttributesandProperties.pdf#page=8"
+      ]
+    ],
+    "detail": [
+      21,
+      5,
+      19,
+      1.89,
+      0,
+      0,
+      3,
+      0,
+      0
+    ]
+  }
+]

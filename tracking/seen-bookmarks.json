@@ -232,6 +232,14 @@
       "date": "2026-12-30",
       "slug": "pdfblood-lab",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2137264168567001181",
+      "title": "Sections：WebGL 2 / GLSL 体积光追剖切管线与 10 个内部结构 3D 标本（gokayfem/sections，MIT-0）",
+      "url": "https://x.com/gokayfem/status/2137264168567001181",
+      "date": "2026-12-31",
+      "slug": "sections-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [

@@ -240,6 +240,14 @@
       "date": "2026-12-31",
       "slug": "sections-lab",
       "note": "public-X fallback (not an owner bookmark)"
+    },
+    {
+      "id": "2138592162669642087",
+      "title": "ThreeRT：Three.js 风格开源实时路径追踪引擎与 Web Worker 多线程模拟（meshy-dev/ThreeRT，MIT，@threert/scene@0.2.1）",
+      "url": "https://x.com/ThreeRT3D/status/2138592162669642087",
+      "date": "2027-01-01",
+      "slug": "threert-worker-lab",
+      "note": "public-X fallback (not an owner bookmark)"
     }
   ],
   "skipped": [
